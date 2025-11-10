@@ -1,22 +1,54 @@
-# Welcome to your Expo app 👋
+# 📱 Sistema de Facturación - App Móvil
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Una aplicación móvil moderna desarrollada con React Native y Expo para la gestión de facturación en instituciones educativas.
 
-## Get started
+## � Características
 
-1. Install dependencies
+- **📊 Dashboard Interactivo**: Visualización de estadísticas en tiempo real
+- **📄 Gestión de Facturas**: Crear, visualizar y gestionar facturas
+- **👤 Perfil de Usuario**: Gestión de cuenta y configuración
+- **🔐 Autenticación Segura**: Login con Supabase
+- **📱 Diseño Responsivo**: Interfaz moderna con Material Design
+- **🎨 Tema Personalizado**: Colores institucionales (#5D87FF)
+- **📊 Base de Datos**: Integración con Supabase para datos en tiempo real
 
+## 🛠️ Tecnologías Utilizadas
+
+- **React Native** - Framework principal
+- **Expo** - Desarrollo y despliegue
+- **TypeScript** - Tipado estático
+- **React Native Paper** - Componentes UI
+- **Supabase** - Backend y base de datos
+- **Expo Router** - Navegación
+- **React Hooks** - Gestión de estado
+
+## 📦 Instalación
+
+1. **Clonar el repositorio**
+   ```bash
+   git clone https://github.com/ingricardotoro/facturacion-app.git
+   cd facturacion-app
+   ```
+
+2. **Instalar dependencias**
    ```bash
    npm install
    ```
 
-2. Start the app
-
-   ```bash
-   npx expo start
+3. **Configurar variables de entorno**
+   
+   Crear un archivo `.env` en la raíz del proyecto:
+   ```env
+   EXPO_PUBLIC_SUPABASE_URL=tu_supabase_url
+   EXPO_PUBLIC_SUPABASE_ANON_KEY=tu_supabase_anon_key
+   EXPO_PUBLIC_APP_NAME=FacturApp
+   EXPO_PUBLIC_APP_VERSION=1.0.0
    ```
 
-In the output, you'll find options to open the app in a
+4. **Ejecutar la aplicación**
+   ```bash
+   npm start
+   ```In the output, you'll find options to open the app in a
 
 - [development build](https://docs.expo.dev/develop/development-builds/introduction/)
 - [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
